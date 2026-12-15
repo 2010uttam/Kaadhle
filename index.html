@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Kaadhale — Pure Vegetarian South Indian Restaurant · Secunderabad</title>
+  <meta name="description" content="Kaadhale is a pure vegetarian South Indian restaurant opposite the Clock Tower, Secunderabad. Ghee-roast dosas, bellam filter coffee, biryanis and a warm dining room. Walk through in 3D, see the menu, reserve a table or order ahead." />
+  <meta name="theme-color" content="#B1442C" />
+  <meta property="og:title" content="Kaadhale — Pure Vegetarian South Indian Restaurant" />
+  <meta property="og:description" content="Ghee-roast dosas, bellam filter coffee and a dining room built for long conversations. Opposite the Clock Tower, Secunderabad." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/img/exterior.jpg" />
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Kaadhale",
+    "servesCuisine": ["South Indian", "Andhra", "Vegetarian"],
+    "priceRange": "₹200–400",
+    "telephone": "+91 88857 01851",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1-1, 8, Sarojini Devi Rd, opp. Clock Tower, Kummari Guda, Shivaji Nagar",
+      "addressLocality": "Secunderabad",
+      "addressRegion": "Telangana",
+      "postalCode": "500003",
+      "addressCountry": "IN"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 17.4399, "longitude": 78.4983 },
+    "openingHours": "Mo-Su 07:00-23:00",
+    "aggregateRating": { "@ratingValue": "4.6", "reviewCount": "6895" }
+  }
+  </script>
+</head>
+<body>
+  <!-- Scroll progress -->
+  <div class="scroll-progress" role="presentation"><div id="scroll-progress-bar"></div></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ══════════════════ SITE HEADER ══════════════════ -->
+  <header id="site-header" class="site-header">
+    <div class="header-top container">
+      <a href="#top" class="brand" aria-label="Kaadhale — back to top">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="17.5" fill="none" stroke="currentColor" stroke-width="2.6"/>
+          <ellipse cx="20" cy="29.4" rx="9.6" ry="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M14.6 15.4c0 5 .9 8.2 2 9.6 1 1.3 2.2 1.7 3.4 1.7s2.4-.4 3.4-1.7c1.1-1.4 2-4.6 2-9.6z" fill="currentColor"/>
+          <ellipse cx="20" cy="15.4" rx="5.4" ry="1.7" fill="var(--gold)"/>
+          <path d="M17 11.6c-.9-1 .9-1.8 0-2.9M23 11.6c-.9-1 .9-1.8 0-2.9" stroke="var(--gold)" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="brand-text">Kaadhale<small>కాధాలే · Pure Veg</small></span>
+      </a>
+
+      <div class="header-right">
+        <button class="icon-btn" id="search-open" aria-label="Search the site" title="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-toggle" aria-label="Switch between light and dark mode" title="Toggle dark mode" aria-pressed="false">
+          <svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.2 5.2l1.9 1.9M16.9 16.9l1.9 1.9M18.8 5.2l-1.9 1.9M7.1 16.9l-1.9 1.9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="currentColor"/></svg>
+        </button>
+        <div class="veg-badge" title="100% pure vegetarian kitchen">
+          <span class="veg-dot" aria-hidden="true"></span> Pure Veg
+        </div>
+        <a class="offer-pill" id="header-offer" href="#offers" hidden>Offer</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#menu" data-nav="menu">Menu</a></li>
+        <li><a href="#reserve" data-nav="reserve">Reserve a Table</a></li>
+        <li><a href="#offers" data-nav="offers">Special Offers</a></li>
+        <li><button type="button" class="nav-btn" id="nav-cart">Cart <span class="count-badge" id="cart-count" hidden>0</span></button></li>
+        <li><button type="button" class="nav-btn" id="nav-account">Your Account</button></li>
+        <li><a href="#reviews" data-nav="reviews">Reviews</a></li>
+        <li><button type="button" class="nav-btn" data-doc="terms">Terms &amp; Conditions</button></li>
+        <li><button type="button" class="nav-btn" data-doc="privacy">Privacy Policy</button></li>
+        <li><a href="#about" data-nav="about">About Us</a></li>
+        <li><a href="#contact" data-nav="contact">Contact Us</a></li>
+        <li class="nav-offer"><a class="offer-pill" id="header-offer-mobile" href="#offers" hidden>Offer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="admin-root" hidden></div>
+
+  <main id="main">
+    <!-- ══════════════════ HERO ══════════════════ -->
+    <section class="hero slide hero-slide" data-slide="home" data-slide-name="Home" id="top" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="seal" id="logo-seal" aria-hidden="true">
+          <svg viewBox="0 0 240 240" class="seal-svg" fill="none">
+            <defs>
+              <linearGradient id="steelGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#DCD5C6"/>
+                <stop offset="22%" stop-color="#FBF8F1"/>
+                <stop offset="48%" stop-color="#EFE9DC"/>
+                <stop offset="78%" stop-color="#CFC7B6"/>
+                <stop offset="100%" stop-color="#B9B09D"/>
+              </linearGradient>
+              <radialGradient id="coffeeGrad" cx="42%" cy="38%" r="72%">
+                <stop offset="0%" stop-color="#8A5A2E"/>
+                <stop offset="55%" stop-color="#5C3517"/>
+                <stop offset="100%" stop-color="#2E1A0C"/>
+              </radialGradient>
+              <linearGradient id="davaraGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFFDF8"/>
+                <stop offset="100%" stop-color="#EFE3CE"/>
+              </linearGradient>
+            </defs>
+            <circle class="seal-ring" cx="120" cy="120" r="104" stroke="var(--brand)" stroke-width="7" stroke-linecap="round"/>
+            <circle class="seal-ring-in" cx="120" cy="120" r="93" stroke="var(--gold)" stroke-width="2"/>
+            <g>
+            <circle class="seal-dot" style="--d:0.75s" cx="202.0" cy="120.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:0.78s" cx="199.2" cy="141.2" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:0.81s" cx="191.0" cy="161.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:0.83s" cx="178.0" cy="178.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:0.86s" cx="161.0" cy="191.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:0.89s" cx="141.2" cy="199.2" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:0.92s" cx="120.0" cy="202.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:0.95s" cx="98.8" cy="199.2" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:0.97s" cx="79.0" cy="191.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.00s" cx="62.0" cy="178.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.03s" cx="49.0" cy="161.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.06s" cx="40.8" cy="141.2" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.09s" cx="38.0" cy="120.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.11s" cx="40.8" cy="98.8" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.14s" cx="49.0" cy="79.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.17s" cx="62.0" cy="62.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.20s" cx="79.0" cy="49.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.23s" cx="98.8" cy="40.8" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.25s" cx="120.0" cy="38.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.28s" cx="141.2" cy="40.8" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.31s" cx="161.0" cy="49.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.34s" cx="178.0" cy="62.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.37s" cx="191.0" cy="79.0" r="2.5" fill="var(--gold)"/>
+            <circle class="seal-dot" style="--d:1.39s" cx="199.2" cy="98.8" r="2.5" fill="var(--gold)"/>
+            </g>
+            <g class="seal-davara">
+              <ellipse cx="120" cy="180" rx="66" ry="13" fill="url(#davaraGrad)" stroke="var(--seal-line)" stroke-width="3.5"/>
+              <ellipse cx="120" cy="179" rx="46" ry="6.8" stroke="var(--gold)" stroke-width="2" opacity=".85"/>
+            </g>
+            <g class="seal-cup">
+              <path d="M84 108 C84 108 84 136 88 152 C92 168 103 175 120 175 C137 175 148 168 152 152 C156 136 156 108 156 108 Z" fill="url(#steelGrad)" stroke="var(--seal-line)" stroke-width="3.4" stroke-linejoin="round"/>
+              <path d="M87 126 Q120 136 153 126" stroke="var(--gold)" stroke-width="3.2" stroke-linecap="round"/>
+              <ellipse cx="120" cy="108" rx="36" ry="7.5" fill="#FBF8F1" stroke="var(--seal-line)" stroke-width="3.4"/>
+              <ellipse cx="120" cy="109" rx="28" ry="5" fill="url(#coffeeGrad)"/>
+              <path d="M101 107.4 Q111 106 121 107.2" stroke="#C89A62" stroke-width="1.4" opacity=".85" stroke-linecap="round"/>
+            </g>
+            <g class="seal-steam" stroke="var(--gold)" stroke-width="4.5" stroke-linecap="round">
+              <path style="--d:1.25s" d="M120 95 C112 86 128 79 120 70 C112 61 128 54 120 45"/>
+              <path style="--d:1.38s" d="M100 94 C94 86 106 81 100 73 C94 65 104 59 98 52"/>
+              <path style="--d:1.51s" d="M140 94 C134 86 146 81 140 73 C134 65 144 59 138 52"/>
+            </g>
+          </svg>
+        </div>
+        <p class="hero-kicker" id="hero-kicker">Pure Vegetarian · Secunderabad</p>
+        <h1 id="hero-title" class="hero-title">Kaadhale</h1>
+        <p class="hero-telugu" id="hero-telugu" lang="te">కాధాలే · ప్యూర్ వెజిటేరియన్ రెస్టారెంట్</p>
+        <p class="hero-sub" id="hero-subtitle">A warm, slow kind of South Indian — ghee-roast dosas, bellam filter coffee and a dining room built for long conversations.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#walkthrough">Walk through the restaurant</a>
+          <a class="btn btn-ghost" href="#menu">Explore the menu</a>
+        </div>
+      </div>
+      <a href="#walkthrough" class="scroll-cue" aria-label="Scroll down to explore">
+        <span>Scroll to explore</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <!-- ══════════════════ 3D WALKTHROUGH ══════════════════ -->
+    <section class="section tour-section slide" data-slide="walkthrough" data-slide-name="3D Walkthrough" id="walkthrough" aria-labelledby="tour-title">
+      <div class="slide-scroll">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">3D Walkthrough</p>
+          <h2 id="tour-title">Walk through Kaadhale</h2>
+          <p class="section-sub" id="tour-subtitle">Step inside a real, walkable 3D model of the dining room — drag to look around, W A S D (or the pad on screen) to walk, or jump straight to any corner.</p>
+        </div>
+
+        <div class="tour-layout">
+          <div class="tour-stage" id="tour-stage" tabindex="0" role="application"
+               aria-label="Walkable 3D model of Kaadhale. Drag to look around; W and S walk forward and back, A and D step sideways; arrow keys also walk. Use the room buttons to jump to a spot.">
+            <canvas id="tour-canvas" aria-hidden="true"></canvas>
+            <div class="tour-fade" id="tour-fade" aria-hidden="true"></div>
+            <div class="tour-hotspots" id="tour-hotspots"></div>
+
+            <div class="tour-hud tour-hud-top">
+              <div class="tour-place">
+                <span class="tour-place-index" id="tour-place-index">01 / 05</span>
+                <strong id="tour-place-name">Entrance</strong>
+              </div>
+              <div class="tour-actions">
+                <button class="icon-btn glass" id="tour-zoom-in" aria-label="Zoom in">+</button>
+                <button class="icon-btn glass" id="tour-zoom-out" aria-label="Zoom out">−</button>
+                <button class="icon-btn glass" id="tour-fullscreen" aria-label="Toggle fullscreen" title="Fullscreen">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="tour-hud tour-hud-bottom">
+              <button class="round-btn" id="tour-prev" aria-label="Previous room">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="tour-minimap" id="tour-minimap" role="group" aria-label="Restaurant floor map — choose a room"></div>
+              <button class="round-btn" id="tour-next" aria-label="Next room">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+
+            <div class="tour-loader" id="tour-loader">
+              <div class="tour-loader-bar"><div id="tour-loader-fill"></div></div>
+              <p id="tour-loader-text">Setting the table…</p>
+            </div>
+
+            <aside class="tour-info" id="tour-info" hidden aria-live="polite">
+              <button class="icon-btn" id="tour-info-close" aria-label="Close info">✕</button>
+              <h3 id="tour-info-title"></h3>
+              <p id="tour-info-text"></p>
+            </aside>
+          </div>
+
+          <aside class="tour-side" aria-label="Tour controls and menu shortcut">
+            <button class="tour-explore" id="tour-explore-menu">
+              <span class="tour-explore-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <span><strong>Explore the Menu</strong><small>See everything we serve →</small></span>
+            </button>
+            <div class="tour-room-list" id="tour-room-list" role="group" aria-label="Rooms"></div>
+            <p class="tour-tip"><strong>Tip:</strong> drag the picture to look around. Arrow keys and Tab also work — every stop and hotspot is keyboard-friendly.</p>
+          </aside>
+        </div>
+        <p class="tour-disclaimer">This is a hand-built 3D visualisation of the dining room, modelled from photographs of the restaurant — a guide to the space, not an architectural drawing. Measurements are approximate.</p>
+      </div>
+          </div>
+    </section>
+
+    <!-- ══════════════════ MENU ══════════════════ -->
+    <section class="section menu-section slide" data-slide="menu" data-slide-name="The Menu" id="menu" aria-labelledby="menu-title">
+      <div class="slide-scroll">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pure Vegetarian</p>
+          <h2 id="menu-title">The Menu</h2>
+          <p class="section-sub" id="menu-subtitle">Everything on the counter today — idlis, dosas, biryanis, chai and sweets.</p>
+        </div>
+
+        <div class="menu-tools">
+          <label class="search-field menu-search">
+            <span class="sr-only">Search dishes in the menu</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input type="search" id="menu-search-input" placeholder="Search dishes — dosa, idli, biryani…" autocomplete="off" />
+          </label>
+          <div class="menu-cats" id="menu-cats" role="tablist" aria-label="Menu categories"></div>
+        </div>
+        <div class="menu-grid" id="menu-grid" aria-live="polite">
+          <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+          <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+        </div>
+        <p class="menu-empty" id="menu-empty" hidden>No dishes match that search. Try “dosa”, “idli” or “coffee”.</p>
+        <p class="menu-gst-note">All prices in ₹. Taxes shown at checkout. Menu subject to seasonal availability — please tell our team about any allergies.</p>
+      </div>
+          
+<!-- ══════════════════ BESTSELLERS ══════════════════ -->
+    <section class="section bestsellers-section" aria-hidden="false" id="bestsellers" aria-labelledby="bestsellers-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">House Favourites</p>
+          <h2 id="bestsellers-title">What People Come Back For</h2>
+          <p class="section-sub" id="bestsellers-subtitle">A few house favourites our regulars keep ordering.</p>
+        </div>
+      </div>
+      <div class="bestsellers-rail" id="bestsellers-rail" tabindex="0" aria-label="Bestselling dishes — scroll horizontally"></div>
+    </section>
+      </div>
+    </section>
+
+    
+
+    <!-- ══════════════════ RESERVE A TABLE ══════════════════ -->
+    <section class="section reserve-section slide" data-slide="reserve" data-slide-name="Reserve a Table" id="reserve" aria-labelledby="reserve-title">
+      <div class="slide-scroll">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Reservations</p>
+          <h2 id="reserve-title">Reserve a Table</h2>
+          <p class="section-sub" id="reserve-subtitle">Book up to 5 days ahead in one-hour slots. 25 of our 40 tables are reservable with a ₹100 advance.</p>
+        </div>
+
+        <div class="reserve-grid">
+          <div class="reserve-panel">
+            <div class="reserve-step">
+              <h3><span class="step-no">1</span> Pick a day <small>(today + 5 days)</small></h3>
+              <div class="date-strip" id="reserve-dates" role="tablist" aria-label="Choose a date"></div>
+            </div>
+            <div class="reserve-step">
+              <h3><span class="step-no">2</span> Pick an hour <small>one-hour seating</small></h3>
+              <div class="slot-grid" id="reserve-slots" aria-live="polite">
+                <p class="muted">Choose a day to see free slots.</p>
+              </div>
+            </div>
+            <div class="reserve-step">
+              <h3><span class="step-no">3</span> Pick your table <small>tables 1–25 are reservable · <span id="reserve-avail-count">25</span> free in this slot</small></h3>
+              <div class="table-map" id="reserve-tables" role="group" aria-label="Pick a table"></div>
+              <p class="legend"><span class="legend-dot free"></span> Free <span class="legend-dot taken"></span> Booked <span class="legend-dot chosen"></span> Your pick</p>
+            </div>
+            <div class="reserve-step">
+              <h3><span class="step-no">4</span> Your details</h3>
+              <form id="reserve-form" novalidate>
+                <div class="form-row two">
+                  <label class="field">
+                    <span>Guests</span>
+                    <select id="reserve-guests" required>
+                      <option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option>
+                      <option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option>
+                      <option value="8">8 guests</option><option value="10">10 guests</option><option value="12">12 guests</option>
+                      <option value="15">15 guests</option><option value="20">20 guests</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Occasion <small>(optional)</small></span>
+                    <input type="text" id="reserve-occasion" maxlength="80" placeholder="Birthday, anniversary…" autocomplete="off" />
+                  </label>
+                </div>
+                <div class="form-row two">
+                  <label class="field">
+                    <span>Name for the table</span>
+                    <input type="text" id="reserve-name" maxlength="60" autocomplete="name" required />
+                  </label>
+                  <label class="field">
+                    <span>Mobile number</span>
+                    <input type="tel" id="reserve-phone" maxlength="10" inputmode="numeric" placeholder="10-digit mobile" autocomplete="tel" required />
+                  </label>
+                </div>
+                <p class="form-error" id="reserve-error" role="alert" hidden></p>
+                <div class="reserve-summary">
+                  <div>
+                    <p class="reserve-summary-line" id="reserve-summary-line">Pick a day, hour and table to continue.</p>
+                    <p class="muted small">A ₹100 advance confirms your table. Cancel free of charge up to 24 hours before your slot.</p>
+                  </div>
+                  <button type="submit" class="btn btn-primary" id="reserve-submit" disabled>Continue to pay ₹100</button>
+                </div>
+                <p class="muted small" id="reserve-auth-note">You’ll need to log in (phone or email + OTP) to confirm — this keeps your booking safe.</p>
+              </form>
+            </div>
+          </div>
+
+          <aside class="reserve-aside">
+            <h3>Good to know</h3>
+            <ul class="ticks">
+              <li>25 of our 40 tables are kept for reservations; the rest are for walk-ins.</li>
+              <li>Slots are one hour — pick the hour you’d like to be seated.</li>
+              <li>Your reservation number is your proof at the door.</li>
+              <li>The ₹100 advance is adjusted against your bill.</li>
+              <li>Cancel up to 24 hours before for a full refund of the advance.</li>
+            </ul>
+            <div class="reserve-mine" id="reserve-mine" hidden>
+              <h3>Your upcoming bookings</h3>
+              <div id="reserve-mine-list"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+          </div>
+    </section>
+
+    <!-- ══════════════════ SPECIAL OFFERS ══════════════════ -->
+    <section class="section offers-section slide" data-slide="offers" data-slide-name="Special Offers" id="offers" aria-labelledby="offers-title">
+      <div class="slide-scroll">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Right Now</p>
+          <h2 id="offers-title">Special Offers</h2>
+          <p class="section-sub" id="offers-subtitle">What’s running at Kaadhale right now.</p>
+        </div>
+        <div class="offers-grid" id="offers-grid">
+          <div class="skeleton-card"></div><div class="skeleton-card"></div>
+        </div>
+      </div>
+          </div>
+    </section>
+
+    <!-- ══════════════════ REVIEWS ══════════════════ -->
+    <section class="section reviews-section slide" data-slide="reviews" data-slide-name="Reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="slide-scroll">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Guest Book</p>
+          <h2 id="reviews-title">What Our Guests Say</h2>
+        </div>
+        <div class="reviews-summary" id="reviews-summary"></div>
+        <div class="reviews-grid" id="reviews-grid"></div>
+
+        <div class="review-form-wrap">
+          <h3>Been to Kaadhale? Leave a review</h3>
+          <form id="review-form" novalidate>
+            <fieldset class="rating-field">
+              <legend>Your rating</legend>
+              <div class="star-input" id="star-input" role="radiogroup" aria-label="Rating from 1 to 5 stars">
+                <button type="button" data-star="1" aria-label="1 star">★</button>
+                <button type="button" data-star="2" aria-label="2 stars">★</button>
+                <button type="button" data-star="3" aria-label="3 stars">★</button>
+                <button type="button" data-star="4" aria-label="4 stars">★</button>
+                <button type="button" data-star="5" aria-label="5 stars">★</button>
+              </div>
+            </fieldset>
+            <label class="field">
+              <span>Your review</span>
+              <textarea id="review-body" rows="4" maxlength="800" placeholder="What did you order? How was the food, the room, the service?" required></textarea>
+              <small class="char-count"><span id="review-chars">0</span>/800</small>
+            </label>
+            <label class="check-field">
+              <input type="checkbox" id="review-consent" required />
+              <span>I agree that my first name and review will be published on this site, and I accept the <button type="button" class="linkish" data-doc="terms">Terms</button> and <button type="button" class="linkish" data-doc="privacy">Privacy Policy</button>.</span>
+            </label>
+            <p class="form-error" id="review-error" role="alert" hidden></p>
+            <p class="form-success" id="review-success" role="status" hidden></p>
+            <button type="submit" class="btn btn-primary" id="review-submit">Post review</button>
+            <p class="muted small">One review per account. Reviews are text and star ratings from verified accounts — we never buy or invent reviews.</p>
+          </form>
+        </div>
+      </div>
+          </div>
+    </section>
+
+    <!-- ══════════════════ ABOUT ══════════════════ -->
+    <section class="section about-section slide" data-slide="about" data-slide-name="About Us" id="about" aria-labelledby="about-title">
+      <div class="slide-scroll">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our Story</p>
+          <h2 id="about-title">About Kaadhale</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy" id="about-copy"></div>
+          <div class="about-gallery" id="about-gallery"></div>
+        </div>
+        <div class="about-facts">
+          <div class="fact">
+            <h3>Find us</h3>
+            <address>
+              1-1, 8, Sarojini Devi Rd, opp. Clock Tower,<br />
+              Kummari Guda, Shivaji Nagar,<br />
+              Secunderabad, Telangana 500003
+            </address>
+            <p class="muted small">Plus Code: CFRW+7X Secunderabad, Telangana</p>
+            <div class="fact-actions">
+              <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query=Kaadhale%2C+Sarojini+Devi+Rd%2C+Secunderabad" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>
+              <a class="btn btn-ghost btn-sm" href="tel:+918885701851">Call the restaurant</a>
+            </div>
+          </div>
+          <div class="fact">
+            <h3>Hours</h3>
+            <p>Every day · <strong>7:00 AM – 11:00 PM</strong></p>
+            <p class="muted small">Breakfast, lunch and dinner. Reservations recommended for weekend lunch and dinner.</p>
+            <h3 style="margin-top:1.2rem">Good for</h3>
+            <p class="muted">Families · kids (high chairs &amp; kids’ menu available) · groups · solo dining · wheelchair-accessible seating · free Wi-Fi · free parking</p>
+          </div>
+          <div class="fact">
+            <h3>At a glance</h3>
+            <ul class="ticks">
+              <li>4.6 ★ across 6,895 Google reviews (as listed on Google)</li>
+              <li>₹200–400 per person, reported by 1,512 diners</li>
+              <li>Dine-in · Takeaway · No-contact delivery</li>
+              <li>100% pure vegetarian kitchen · millet &amp; vegan-friendly options</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+          </div>
+    </section>
+
+    <!-- ══════════════════ CONTACT ══════════════════ -->
+    <section class="section contact-section slide" data-slide="contact" data-slide-name="Contact Us" id="contact" aria-labelledby="contact-title">
+      <div class="slide-scroll">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Get in Touch</p>
+          <h2 id="contact-title">Contact Us</h2>
+          <p class="section-sub" id="contact-subtitle">Questions, large groups, or a table for a celebration — call, write or just walk in.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a class="contact-card" href="tel:+918885701851">
+              <span class="contact-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 3.8l2.8-.6 1.7 3.9-1.8 1.4a12.8 12.8 0 0 0 6.2 6.2l1.4-1.8 3.9 1.7-.6 2.8a2 2 0 0 1-2.1 1.6C10.5 18.4 5.6 13.5 5 5.9a2 2 0 0 1 1.6-2.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+              <span><strong>Call us</strong><br />+91 88857 01851</span>
+            </a>
+            <a class="contact-card" href="mailto:hello@kaadhale.example">
+              <span class="contact-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 7l7.5 6 7.5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              <span><strong>Email</strong><br />hello@kaadhale.example</span>
+            </a>
+            <div class="contact-card static">
+              <span class="contact-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              <span><strong>Visit</strong><br />Sarojini Devi Rd, opp. Clock Tower, Secunderabad 500003</span>
+            </div>
+            <div class="contact-card static">
+              <span class="contact-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              <span><strong>Open</strong><br />Every day, 7:00 AM – 11:00 PM</span>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row two">
+              <label class="field">
+                <span>Name</span>
+                <input type="text" id="contact-name" maxlength="60" autocomplete="name" required />
+              </label>
+              <label class="field">
+                <span>Email <small>(or phone)</small></span>
+                <input type="text" id="contact-email" maxlength="254" autocomplete="email" />
+              </label>
+            </div>
+            <label class="field">
+              <span>Phone <small>(if you’d rather we call)</small></span>
+              <input type="tel" id="contact-phone" maxlength="10" inputmode="numeric" autocomplete="tel" />
+            </label>
+            <label class="field">
+              <span>Subject</span>
+              <input type="text" id="contact-subject" maxlength="100" required placeholder="Group booking, feedback, catering…" />
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea id="contact-message" rows="5" maxlength="1500" required></textarea>
+            </label>
+            <label class="check-field">
+              <input type="checkbox" id="contact-consent" required />
+              <span>I agree that Kaadhale may use these details to reply to me, as described in the <button type="button" class="linkish" data-doc="privacy">Privacy Policy</button>.</span>
+            </label>
+            <p class="form-error" id="contact-error" role="alert" hidden></p>
+            <p class="form-success" id="contact-success" role="status" hidden></p>
+            <button type="submit" class="btn btn-primary" id="contact-submit">Send message</button>
+          </form>
+        </div>
+        <div class="thanks-band" aria-hidden="true">
+          <p>“Kaadhale” is a love letter to slow mornings, strong coffee and the people you share them with.</p>
+          <p class="thanks-big">— Thank you for visiting. See you at the table. —</p>
+        </div>
+      </div>
+          </div>
+    </section>
+
+    <!-- ══════════════════ FAQ ══════════════════ -->
+    <section class="section faq-section slide" data-slide="faq" data-slide-name="FAQ" id="faq" aria-labelledby="faq-title">
+      <div class="slide-scroll">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Good Questions</p>
+          <h2 id="faq-title">Frequently Asked</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How do I reserve a table, and what does it cost?</summary>
+            <div class="faq-a"><p>Pick a day (up to 5 days ahead) and a one-hour slot, choose one of the 25 reservable tables, and confirm with a ₹100 advance paid online. You’ll get a reservation number (like KDL-R…) — show it at the door. The advance is adjusted against your final bill, and it’s fully refundable if you cancel more than 24 hours before your slot.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need an account to book or order?</summary>
+            <div class="faq-a"><p>Yes — booking and ordering require a free account verified with a one-time code sent to your email or mobile. That’s how your reservation number and order updates stay secure. Browsing the menu, the walkthrough and the reviews needs no account.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Is everything vegetarian?</summary>
+            <div class="faq-a"><p>Yes. Kaadhale is a 100% pure vegetarian kitchen — no meat, no eggs in any dish. Many dishes are naturally vegan-friendly and there are millet-based options across the menu. Tell our team about any allergies when you order; our kitchen handles nuts and dairy.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Can I pre-order food to be ready when I arrive?</summary>
+            <div class="faq-a"><p>Yes — choose “Dine-in” at checkout and your food starts as you arrive, or choose delivery / takeaway for the address of your choice. Payment is made online before the kitchen starts, and the kitchen may decline if an item sells out (you’re refunded in full).</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How do cancellations and refunds work?</summary>
+            <div class="faq-a"><p>Reservations: free cancellation (full ₹100 refund) up to 24 hours before the slot. Orders: free cancellation until the kitchen accepts the order. Refunds go back to your original payment method in 5–7 working days. The full policy is in the Refund &amp; Cancellation Policy in the footer.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What are your opening hours and where exactly are you?</summary>
+            <div class="faq-a"><p>We’re open every day, 7:00 AM to 11:00 PM, at 1-1, 8, Sarojini Devi Rd, opposite the Clock Tower, Kummari Guda, Shivaji Nagar, Secunderabad, Telangana 500003. There’s free parking, wheelchair-accessible seating, high chairs for children and free Wi-Fi.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Which payments do you accept?</summary>
+            <div class="faq-a"><p>Online payments on this site are processed by our payment gateway (UPI, cards and netbanking). At the restaurant we accept credit and debit cards and UPI.</p></div>
+          </details>
+        </div>
+      </div>
+          </div>
+    </section>
+
+<footer class="site-footer slide" id="footer" data-slide="footer" data-slide-name="Footer & legal" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Kaadhale <span>కాధాలే</span></p>
+        <p class="muted">Pure vegetarian South Indian restaurant<br />Opposite the Clock Tower, Sarojini Devi Rd, Secunderabad, Telangana 500003<br />
+          <a href="tel:+918885701851">+91 88857 01851</a> · <a href="mailto:hello@kaadhale.example">hello@kaadhale.example</a></p>
+        <p class="muted small">Legal name &amp; GSTIN are displayed on your bill and at the restaurant. FSSAI licence displayed at the premises.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#reserve">Reserve a Table</a></li>
+          <li><a href="#offers">Special Offers</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Policies</h3>
+        <ul class="footer-links">
+          <li><button type="button" class="linkish" data-doc="terms">Terms &amp; Conditions</button></li>
+          <li><button type="button" class="linkish" data-doc="privacy">Privacy Policy</button></li>
+          <li><button type="button" class="linkish" data-doc="cookies">Cookie Policy</button></li>
+          <li><button type="button" class="linkish" data-doc="refund">Refund &amp; Cancellation Policy</button></li>
+          <li><button type="button" class="linkish" data-doc="accessibility">Accessibility Statement</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="footer-year">2026</span> Kaadhale. All rights reserved.</p>
+      <p class="muted small">Policies last updated <span id="footer-policy-date">15 December 2026</span> · <button type="button" class="linkish" id="cookie-settings-link">Cookie settings</button></p>
+    </div>
+  </footer>
+  </main>
+
+  <!-- slide deck chrome -->
+  <div class="slide-chrome" aria-hidden="false">
+    <button type="button" class="slide-arrow" id="slide-prev" aria-label="Previous slide">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="slide-dots" id="slide-dots" role="tablist" aria-label="Slides"></div>
+    <button type="button" class="slide-arrow" id="slide-next" aria-label="Next slide">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  
+
+  <!-- ══════════════════ FLOATING ACTIONS ══════════════════ -->
+  <div class="fab-stack">
+    <button class="fab fab-top" id="back-to-top" aria-label="Back to top" title="Back to top" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <a class="fab fab-contact" href="tel:+918885701851" aria-label="Call Kaadhale — quick contact" title="Call us">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.8l2.8-.6 1.7 3.9-1.8 1.4a12.8 12.8 0 0 0 6.2 6.2l1.4-1.8 3.9 1.7-.6 2.8a2 2 0 0 1-2.1 1.6C10.5 18.4 5.6 13.5 5 5.9a2 2 0 0 1 1.6-2.1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+
+  <!-- ══════════════════ COOKIE BANNER ══════════════════ -->
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-title" hidden>
+    <div class="cookie-copy">
+      <strong id="cookie-title">A small note about cookies</strong>
+      <p>We only use cookies that keep the site working (login session and your preferences). With your permission we’d also like to count visits to improve the site — no ads, no third-party trackers. <button type="button" class="linkish" data-doc="cookies">Cookie Policy</button></p>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost btn-sm" id="cookie-necessary">Only what’s needed</button>
+      <button class="btn btn-primary btn-sm" id="cookie-accept">Accept all</button>
+    </div>
+  </div>
+
+  <!-- ══════════════════ SEARCH OVERLAY ══════════════════ -->
+  <div class="overlay" id="search-overlay" hidden>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search Kaadhale">
+      <label class="search-field big">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="site-search-input" placeholder="Search dishes, sections, policies…" autocomplete="off" />
+        <kbd>Esc</kbd>
+      </label>
+      <div id="search-results" class="search-results" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════ CART DRAWER ══════════════════ -->
+  <div class="drawer-scrim" id="cart-scrim" hidden></div>
+  <aside class="drawer cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <header class="drawer-head">
+      <h2 id="cart-title">Your Cart</h2>
+      <button class="icon-btn" data-close="cart" aria-label="Close cart">✕</button>
+    </header>
+    <div class="drawer-body" id="cart-body"></div>
+    <div class="drawer-foot" id="cart-foot"></div>
+  </aside>
+
+  <!-- ══════════════════ ACCOUNT DRAWER ══════════════════ -->
+  <div class="drawer-scrim" id="account-scrim" hidden></div>
+  <aside class="drawer account-drawer" id="account-drawer" role="dialog" aria-modal="true" aria-labelledby="account-title" hidden>
+    <header class="drawer-head">
+      <h2 id="account-title">Your Account</h2>
+      <button class="icon-btn" data-close="account" aria-label="Close account panel">✕</button>
+    </header>
+    <div class="drawer-body" id="account-body"></div>
+  </aside>
+
+  <!-- ══════════════════ MODAL (auth / payment / confirm / doc) ══════════════════ -->
+  <div class="modal-scrim" id="modal-scrim" hidden>
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <header class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button class="icon-btn" id="modal-close" aria-label="Close dialog">✕</button>
+      </header>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript>
+    <div class="noscript-note">Kaadhale’s site needs JavaScript for the 3D walkthrough, menu and reservations. You can always call us on +91 88857 01851 — we’re happy to help.</div>
+  </noscript>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
